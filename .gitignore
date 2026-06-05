@@ -1,0 +1,23 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+*.pyc
+.pytest_cache/
+
+# SQLite databases
+*.sqlite
+*.sqlite-*
+
+# Node / frontend
+web/node_modules/
+web/dist/
+web/.svelte-kit/
+
+# Claude / superpowers local state
+.claude/
+.superpowers/
+
+# macOS
+.DS_Store

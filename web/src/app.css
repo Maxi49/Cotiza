@@ -1,0 +1,81 @@
+@import 'tailwindcss';
+
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --border: #e2e8f0;
+  --text: #0f172a;
+  --text-secondary: #64748b;
+  --text-muted: #94a3b8;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --stock-in: #16a34a;
+  --stock-out: #dc2626;
+  --stock-quote: #d97706;
+}
+
+[data-theme='dark'] {
+  --bg: #0a0f1e;
+  --surface: #111827;
+  --border: #1f2937;
+  --text: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #475569;
+  --accent: #3b82f6;
+  --accent-hover: #2563eb;
+  --stock-in: #4ade80;
+  --stock-out: #f87171;
+  --stock-quote: #fbbf24;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, system-ui, sans-serif;
+  transition: background 200ms, color 200ms;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+.hover-card {
+  transition: box-shadow 150ms, transform 150ms;
+}
+.hover-card:hover {
+  box-shadow: 0 4px 24px color-mix(in srgb, var(--accent) 15%, transparent);
+  transform: translateY(-2px);
+}
+.hover-lift {
+  transition: box-shadow 150ms, transform 150ms;
+}
+.hover-lift:hover {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+.input-field:focus {
+  border-color: var(--accent) !important;
+  outline: none;
+}
+.btn-accent:hover {
+  background: var(--accent-hover) !important;
+}
+.hover-accent:hover {
+  border-color: var(--accent) !important;
+  color: var(--accent) !important;
+}
+.hover-bg:hover {
+  background: var(--bg) !important;
+}

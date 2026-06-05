@@ -1,0 +1,103 @@
+- id: polo_positivo
+  name: Polo Positivo
+  logo_url: /logos/polo_positivo.png
+  base_url: https://polopositivo.ar/
+  platform: prestashop
+  scrape_mode: catalog
+  enabled: true
+  seed_urls:
+    - https://polopositivo.ar/105-UNIPOLAR-CATEGORIA-5----------------------------------------
+    - https://polopositivo.ar/213-UNIPOLAR-CATEGORIA-4----------------------------------------
+- id: cruzzolin
+  name: Cruzzolin
+  logo_url: /logos/cruzzolin.png
+  base_url: https://tienda.cruzzolin.com.ar/
+  platform: woocommerce
+  scrape_mode: catalog
+  enabled: true
+  seed_urls:
+    - https://tienda.cruzzolin.com.ar/categoria/conductores-electricos/
+    - https://tienda.cruzzolin.com.ar/categoria/interruptores-proteccion/
+    - https://tienda.cruzzolin.com.ar/categoria/herramientas/
+    - https://tienda.cruzzolin.com.ar/categoria/canalizacion/
+    - https://tienda.cruzzolin.com.ar/categoria/iluminacion/
+    - https://tienda.cruzzolin.com.ar/categoria/smart_home/
+    - https://tienda.cruzzolin.com.ar/categoria/aislacion/
+    - https://tienda.cruzzolin.com.ar/categoria/automatismo/
+    - https://tienda.cruzzolin.com.ar/categoria/cajas/
+    - https://tienda.cruzzolin.com.ar/categoria/conexionado/
+    - https://tienda.cruzzolin.com.ar/categoria/energia/
+    - https://tienda.cruzzolin.com.ar/categoria/gabinetes/
+    - https://tienda.cruzzolin.com.ar/categoria/conmutadoras/
+    - https://tienda.cruzzolin.com.ar/categoria/mando-senalizacion/
+    - https://tienda.cruzzolin.com.ar/categoria/residencial/
+    - https://tienda.cruzzolin.com.ar/categoria/motores/
+- id: electro_alem
+  name: Electro Alem
+  logo_url: /logos/electro_alem.png
+  base_url: https://electroalem.com/
+  platform: woocommerce
+  scrape_mode: catalog
+  enabled: true
+  seed_urls:
+    - https://electroalem.com/tienda/
+    - https://electroalem.com/categoria-producto/electricidad-cordoba/
+    - https://electroalem.com/categoria-producto/industria-electroalem/
+    - https://electroalem.com/categoria-producto/conectividad-electroalem/
+- id: electrocity
+  name: Electrocity
+  logo_url: /logos/electrocity.png
+  base_url: https://electrocity.com.ar/
+  platform: tiendanube
+  scrape_mode: catalog
+  enabled: true
+  seed_urls:
+    - https://electrocity.com.ar/productos/
+    - https://electrocity.com.ar/llaves-de-luz/
+    - https://electrocity.com.ar/herramientas/
+    - https://electrocity.com.ar/iluminacion/
+- id: liesa
+  name: LIESA
+  logo_url: /logos/liesa.png
+  base_url: https://liesa.com.ar/
+  platform: odoo
+  scrape_mode: catalog
+  enabled: true
+  seed_urls:
+    - https://liesa.com.ar/shop
+    - https://liesa.com.ar/shop/category/automatizacion-7418
+    - https://liesa.com.ar/shop/category/proteccion-y-maniobra-7419
+- id: edificor
+  name: Edificor
+  logo_url: /logos/edificor.png
+  base_url: https://www.edificor.com.ar/
+  platform: vtex
+  scrape_mode: catalog
+  enabled: true
+  seed_urls:
+    - https://www.edificor.com.ar/coleccion-mura
+    - https://www.edificor.com.ar/edificor
+- id: darsie
+  name: Darsie
+  logo_url: /logos/darsie.png
+  base_url: https://www.darsie.com/
+  platform: prestashop
+  scrape_mode: catalog
+  enabled: true
+  seed_urls:
+    - https://www.darsie.com/productos-rebajados
+    - https://www.darsie.com/216-pisos-y-revestimientos
+- id: ranco
+  name: Ranco
+  logo_url: /logos/ranco.png
+  base_url: https://www.ranco.com.ar/
+  platform: prestashop
+  scrape_mode: catalog
+  enabled: true
+  seed_urls:
+    - https://www.ranco.com.ar/225-ba%C3%B1o
+    - https://www.ranco.com.ar/233-cocina
+    - https://www.ranco.com.ar/267-lavadero-exterior
+    - https://www.ranco.com.ar/363-material-grueso
+    - https://www.ranco.com.ar/327-pisos-y-revestimientos
+    - https://www.ranco.com.ar/318-terminacion-decoracion
